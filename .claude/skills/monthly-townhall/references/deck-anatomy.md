@@ -38,7 +38,7 @@ opening          NEXT CHAPTER — 3단계 오프닝(기본). Review 2026 → Pre
 answer           목차 — 6챕터 세로 한 줄
 part-connect     Chapter 01 조직문화      → gwp-q1, gwp-q1-moments, gwp-q1-gift, gwp-q2, gwp-q2-acts, gwp-q2-voices, part-gwp (사내 임베드 nov_partGWP)
 part-celebrate   Chapter 02 그룹 축하소식 → celebrate (사내 임베드 nov_prize)
-part-ax          Chapter 03 AX Synergy    → ax
+part-ax          Chapter 03 AX Synergy    → ax (사내 임베드 oct_ax)
 part-patent      Chapter 04 특허          → patent (사내 임베드 nov_patent)
 part-strategy    Chapter 05 중점추진전략  → strategy (사내 임베드 nov_str)
 leader           Chapter 06 그룹장님 말씀 (챕터 제목 장 자체가 마지막 장)
